@@ -18,9 +18,9 @@ public class GestionProfApplication {
     ApplicationRunner start(ProfesseurRepo repo) {
         return args -> {
             Stream.of(
-                    new Professeur("Kahlaoui", "Rayane", "rayane@example.com", "Informatique"),
-                    new Professeur("Belhiba", "Asma", "asma@example.com", "Mathematiques"),
-                    new Professeur("Manai", "Med Aziz", "medaziz@example.com", "Physique")).forEach(repo::save);
+                    new Professeur("Hajeri", "Abderrahmen", "hajeri@example.com", "Intelligence Artificielle"),
+                    new Professeur("Gharbi", "Zied", "zied@example.com", "Reseaux"),
+                    new Professeur("Hammami", "Mohamed", "hammami@example.com", "Base de données")).forEach(repo::save);
 
             repo.findAll().forEach(System.out::println);
         };
